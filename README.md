@@ -35,8 +35,14 @@
 | [⚔️ Units: Characters, Vehicles & Brickmechs](docs/02_UNITS_SYSTEM.md) | Every unit type on the table — from a lone Operative to a 60-brick Kaiju Mech |
 | [🎯 Core Stats System: The Clash](docs/03_CORE_RULES_STATS.md) | Movement, saves, attack dice, Momentum, and the balance math for home play |
 | [🌍 Lore & Settings](docs/04_LORE_AND_SETTINGS.md) | Four worlds to fight in — each tuned to a different style of play and storytelling |
-| [🧱 Components: Dice, Counters & Tokens](docs/05_COMPONENTS_DICE_TOKENS.md) | Brick-built dice housings, Momentum pool trays, Command Caps, counters, and character customization examples |
+| [🧱 Components: Dice, Counters & Tokens](docs/05_COMPONENTS_DICE_TOKENS.md) | Brick-built dice housings, Momentum pool trays, Command Caps, counters, big props, and character customization examples |
 | [⚡ Quick Reference Card](QUICK_REFERENCE.md) | Everything you need at the table, one page |
+
+### 🖨️ Printable pack (`printables/`)
+Ready-to-print PDFs — no plastic required to start:
+- **`warbrick_battlefield_mat.pdf`** — true-scale battlefield mat (1 stud = 8 mm) with deployment bands and objective markers; baseplates sit *next to* it, never glued to it
+- **`warbrick_unit_cards.pdf`** — four blank unit cards per page, cut along the dashed line
+- **`warbrick_command_caps.pdf`** — six numbered initiative tiles for the brick-built Command Cap bluffing system
 
 ---
 
@@ -44,7 +50,7 @@
 
 1. **Minifigures** — any era, any theme. Heads, torsos, legs; swap them freely.
 2. **Bricks & plates** — 2x4 plates for unit bases, Technic beams and bricks for terrain walls and vehicles.
-3. **A battlefield surface** — baseplates, a large table, or even the floor with masking tape zone lines.
+3. **A battlefield surface** — free-standing baseplates set side by side (no connectors needed!), a large table, the printed [battlefield mat](printables/warbrick_battlefield_mat.pdf), or even the floor with masking tape zone lines.
 4. **Dice** — six per player (or one shared pool; we're not picky).
 5. **Unit cards** — print them from the docs, or just write squad stats on index cards. Homebrew is welcome here.
 

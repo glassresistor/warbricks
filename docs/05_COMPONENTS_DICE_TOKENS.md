@@ -27,14 +27,10 @@ Color legend used throughout:
 
 WARBRICK runs entirely on **six-sided dice**, so no exotic polyhedral hunting is required. Here's how to make them feel like WARBRICK instead of monopoly spares:
 
-### 2.1 Clash Dice (the core d6s)
-Any standard d6 works — the rules read plain numbers (4+ hits, 3+ saves). But dress them up:
+### 2.1 Clash Dice (the core d6s) — no labels needed
+**Standard pipped d6s ARE the WARBRICK die.** The rules read plain numbers (4+ hits, 3+ saves), every face already shows its pip count, and Critical Snap is simply a natural 6 — which your dice already announce. No sticker sheets, no label printing, no paint jobs.
 
-- **Option A — Label sheets:** print the face art below onto sticker paper or card stock and stick one label per die face. Each label is a **9×9 mm square** with the number in bold plus its icon:
-  - `4` and above → ⚔️ crossed-brick hit icon (green tint)
-  - `6` → 💥 golden stud burst (**CRITICAL SNAP!**)
-  - Low faces (1–3) keep plain pips — failure should look boring.
-- **Option B — Paint & decal:** white dice with black-painted numbers, then a gold dot sticker on every face for the crits. Ten minutes per die set; looks fantastic under lamp light.
+The styling work happens *around* the dice instead: build the props below so the table itself tells the story, and let plain white-or-black dice stay gloriously boring mid-roll. (If you still want themed faces, see `printables/` — but it's optional flavor, not required.)
 
 **How many?** 6 d6 per player minimum (attack pools + defense pools), plus 2 spare shared dice for Momentum rerolls if you play loose. One "house pool" of 4 extra dice keeps games flowing when someone's mid-roll and wants to fidget.
 
@@ -109,8 +105,8 @@ LEGO makes minifig-scale **flagpole + flag elements** for exactly this: clip the
 ### 3.5 Unit Bases & Faction Coding 🎨
 Squad bases are 2x4 plates per minifig (or shared formation plates). Two homebrew touches:
 
-- **Faction color goes *under* the base** — a colored tile or sticker on the underside, visible only from your seat. Opponents can't tell your elite guard from your skirmishers at a glance; you always know yours.
-- **Rank chevrons:** tiny 1x1 tiles stuck to the front edge of each squad's lead minifig base mark sergeants/heroes — helps new players find who matters without reading cards mid-turn.
+- **Faction color goes *under* the base** — snap a colored 1x2 tile or clip-on tab onto an exposed stud of the base plate, angled so only your seat sees it. No stickers, no glue: opponents can't tell your elite guard from your skirmishers at a glance; you always know yours.
+- **Rank chevrons:** tiny 1x1 tiles clipped to the front edge of each squad's lead minifig base mark sergeants/heroes — helps new players find who matters without reading cards mid-turn.
 
 ---
 
@@ -157,9 +153,35 @@ Glory Gear changes looks, never stats (see [Units §6](02_UNITS_SYSTEM.md#6-glor
 
 ---
 
-## 6. Quick Build Order (first game night checklist) ✅
-1. Print/apply Clash Die labels (or just grab plain dice — rules-first, style later).
-2. Build two Command Caps + tray.
+## 6. Big Props Over Labels 🏰
+
+*The design philosophy, restated as a rule: if a component needs to be identifiable at the table, **build it bigger** — not label it smaller.* Stickers peel, paint chips, and printed faces vanish into the carpet. A brick-built prop survives every campaign, looks better in photos, and doubles as terrain. Here's the props armory:
+
+### The Momentum Cauldron 🟡
+A bowl-shaped build (stacked round plates or a Technic ring) sitting center-table between both players' pool trays. **Spent** Momentum studs drop into the cauldron; **earned** ones go to your tray. The cauldron is literally where momentum "goes" — spend it and watch the pile grow. Build one per army, or one shared for co-op games.
+
+### The Objective Dais 🟡
+A stepped pedestal (3–4 layers of increasingly wide plates) topped with a gold 1x2 brick or tile: a tiny throne for each objective point. Holding an objective means *physically* placing your squad's base on the dais — visible, contested, and dramatic when someone steals it mid-turn.
+
+### The Gatehouse 🚩
+An archway of Technic beams with banner masts (flagpole elements) on top. Use it as a rally point terrain piece: squads that start their activation under the gate get +1 to their first attack die that turn ("through the gates!"). Banners swap colors per faction — your army's identity, built in plastic.
+
+### The Campfire 🔥
+A ring of grey 1x1 round plates with a transparent-orange flame element in the middle. Optional scenario piece: units within 2 studs of a lit campfire ignore the first point of structure damage each turn ("catching breath") — and it's where the "Tableaus of the Fallen" storytelling moments happen between battles.
+
+### The Watchtower 👁️
+A tall stack (6+ bricks) with a flagpole on top. Place one per battlefield flank: whoever controls the tower at end of turn may peek-fire with one squad at +1 AD using the Peek Rule from full height. Snipers love towers; everyone else hates them. Perfect.
+
+### The Treasure Chest 🟡🔵
+(From [Lore §4](04_LORE_AND_SETTINGS.md#4-the-brick-ocean-)) A hinged-lid build holding the Lost Chest campaign prize — open it only on the final mission, and let whoever opens it narrate the epilogue.
+
+**Why this beats stickers:** every prop above is terrain *and* a game-state marker at once. The table gets more interesting, the components get tougher, and nobody has to read tiny print mid-turn because "the gold brick on the tall stack" says everything you need to know.
+
+---
+
+## 7. Quick Build Order (first game night checklist) ✅
+1. Grab plain d6s — no prep needed; print the [battlefield mat](../printables/warbrick_battlefield_mat.pdf) and [unit card sheet](../printables/warbrick_unit_cards.pdf) if you want paper components.
+2. Build two Command Caps + tray (numbers from `warbrick_command_caps.pdf`).
 3. Set out Momentum pool trays and a handful of amber round studs per side.
 4. Mount reactor housings on any Brickmechs you own; pack spare red/black cores in the pouch.
 5. Flag elements for wounds, gold bricks for objectives — done.

@@ -11,7 +11,7 @@ A standard WARBRICK battle happens on **4–9 "Sector Plates"**, where one plate
 
 - A **32×32 stud baseplate** (the classic), or
 - Two interlocked 16×16 plates, or
-- Any flat surface divided into zones with masking tape.
+- Any flat surface divided into zones with masking tape — including the free [printable battlefield mat](../printables/warbrick_battlefield_mat.pdf) in `printables/`, which is true-scale and needs zero plastic.
 
 | Battle size | Sector Plates | Recommended area | Units per side |
 |---|---|---|---|
@@ -19,7 +19,12 @@ A standard WARBRICK battle happens on **4–9 "Sector Plates"**, where one plate
 | **Skirmish** (default) | 4 (2×2) | ~1.8 × 1.2 m / two tables pushed together | 3–5 squads or mixed force |
 | **Warzone** | 6–9 | Floor battle, epic scale | 6+ units each |
 
-> 🧱 **Home tip:** Don't own nine baseplates? One plate + cardboard extensions clipped with tape works perfectly. The rules only care about *studs of distance*, not the brand of plastic under your dice.
+### The Freestanding Rule 🧱
+> **Baseplates are NOT glued, clipped, or interlocked.** They sit side by side as free-standing tiles. No connectors required — if a plate shifts mid-battle, nudge it back and keep playing.
+
+- **Gaps are fine:** a 1–2 stud gap between plates doesn't break anything. Measure distances across gaps in normal studs (the grid lines on the printable mat make this trivial).
+- **Alignment is optional but recommended:** line up plate edges with the mat's bold 4-stud lines and long moves stay countable mid-turn.
+- **Mixed surfaces allowed:** a baseplate next to a cardboard extension next to the printed mat? Legal. The rules only care about *studs of distance*, not the brand of plastic (or paper) under your dice.
 
 ### Distances are measured in studs
 - All movement, engagement ranges and deployment distances use **LEGO stud pitch (8 mm)** as the unit of measure — call them **"studs."**
@@ -88,6 +93,7 @@ Because your table is made of real objects, the game leans in:
 - **Deployment zones:** each player sets up within **12 studs** of their table edge. Terrain placed *before* deployment can't be inside either zone (unless you want it to be — house rules are legal here).
 - **Objective markers:** use any distinct bricks as objective tokens ("Studs of Power," "Supply Crates," "The Golden Brick"). Standard missions place 3 objectives: one center, two in opposite corners.
 - **Terrain fairness rule for home play:** whoever sets up terrain first may not place tall (>5 brick) features within their own deployment zone. Prevents the classic "fortress wall" opener and keeps battles honest between friends.
+- **No-sticker policy:** faction identity lives in *built* props (banners, daises, gatehouses — see [Components §6](05_COMPONENTS_DICE_TOKENS.md#6-big-props-over-labels)), not paper labels. If a component needs identifying at the table, build it bigger instead of labeling it smaller.
 
 ---
 
