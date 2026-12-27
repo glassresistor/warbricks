@@ -85,7 +85,7 @@ Max pool: **3**. Max spend per unit per turn: **2**.
 | 🔮 Purple die, kept aside | **Glitch Die** | Neon Concord misfire/chaos rolls only |
 | 🎖️ Numbered tile under a cup | **Command Cap** | Secret initiative pick; lift to reveal |
 
-Full builds in `docs/05_COMPONENTS_DICE_TOKENS.md`.
+Full builds in `docs/05_COMPONENTS_DICE_TOKENS.md`; model manuals (galleon / flagship / mech) in `docs/06_BUILD_EXAMPLES.md`.
 
 ---
 

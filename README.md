@@ -36,6 +36,7 @@
 | [🎯 Core Stats System: The Clash](docs/03_CORE_RULES_STATS.md) | Movement, saves, attack dice, Momentum, and the balance math for home play |
 | [🌍 Lore & Settings](docs/04_LORE_AND_SETTINGS.md) | Four worlds to fight in — pirate-and-island flavor with anime freedom heart, Marines as an optional faction, Three-Flag Brawl mode (§7) |
 | [🧱 Components: Dice, Counters & Tokens](docs/05_COMPONENTS_DICE_TOKENS.md) | Brick-built dice housings, Momentum pool trays, Command Caps, counters, big props, and character customization examples |
+| [🏗️ Build Examples](docs/06_BUILD_EXAMPLES.md) | Three full model manuals with parts lists: pirate galleon, Marine flagship, Warden-class Brickmech |
 | [⚡ Quick Reference Card](QUICK_REFERENCE.md) | Everything you need at the table, one page |
 
 ### 🖨️ Printable pack (`printables/`)

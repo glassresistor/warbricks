@@ -15,9 +15,9 @@ Every unit card has at most five numbers on it. That's the whole system:
 | **SAVE** | The number you need on a defense die to cancel one hit. Lower is better | 2+ (elite armor) → 6+ (none) |
 | **AD** (Attack Dice) | How many dice your attack rolls | 2–7 depending on weapon & squad size |
 | **Hit Target** | What each attack die needs to score a hit | Usually 4+, some weapons 5+ or auto-hit |
-| **DD** (Defense Pool) | How many dice the defender rolls when attacked | Equal to the unit's save value + cover bonus, capped at number of hits taken* |
+| **DD** (Defense Pool) | How many dice the defender rolls when attacked | The printed DEFENSE POOL on the unit card; if a card omits it, derive as SAVE + cover bonus, capped at incoming hits* |
 
-\* *You never roll more defense dice than incoming hits — no one gets lucky off-screen.*
+\* *You never roll more defense dice than incoming hits — no one gets lucky off-screen. Vehicles and Brickmechs always use their card's printed DEFENSE POOL (armor is a different system from saves); cover bonuses apply to that pool the same way they apply to squad saves.*
 
 ---
 
