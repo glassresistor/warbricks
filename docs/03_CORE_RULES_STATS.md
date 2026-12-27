@@ -19,6 +19,8 @@ Every unit card has at most five numbers on it. That's the whole system:
 
 \* *You never roll more defense dice than incoming hits — no one gets lucky off-screen. Vehicles and Brickmechs always use their card's printed DEFENSE POOL (armor is a different system from saves); cover bonuses apply to that pool the same way they apply to squad saves.*
 
+> 🏠 **Handwritten-card shortcut:** if you're writing squads on index cards, set each squad's Defense Pool equal to its current model count. It matches the math above closely enough and keeps every brick worth defending.
+
 ---
 
 ## 2. Resolving an Attack: THE CLASH 🎲
@@ -95,12 +97,18 @@ Momentum makes WARBRICK feel like an *army* fighting, not a list of solos. It's 
 2. **Activation Phase.** Activate one unit at a time, alternating sides after each activation (alternating = less alpha-strike snowballing). A squad may: Move → then Shoot **or** Fight (not both) → use special rules. Vehicles move on their card's speed; Brickmechs roll the Reactor Die first thing.
 3. **End Phase.** Collect Momentum, check objectives, remove casualties from memory (they're already off the table).
 
+### Victory Conditions 🏆
+- **Standard play:** at end of turn each side scores one **Victory Stud** per objective held; first army to reach **5 Victory Studs** wins. This is the default — it forces armies across open ground, which is where Momentum, cover and boarding actions actually matter.
+- **Annihilation (quick mode):** win by destroying every enemy unit. Fun for teaching and duels, but know what you're choosing: automated playtests show annihilation games favor armored lists almost always, because small-arms attacks struggle against high Defense Pools while objectives never pressure them to close distance. Use it as a training ground, not the main event.
+- **Three-Flag Brawl** (see [Lore §7.4](04_LORE_AND_SETTINGS.md#7-the-pirate--island-layer--anime-freedom-flavor-everywhere)): free-for-all scored on bounty tokens instead of survival.
+
 ---
 
 ## 6. Shooting & Fighting in practice
 
 - **Ranged attacks:** any unit with a ranged weapon may shoot units within its listed range and LOS. Terrain cover applies as per [Map & Terrain](01_MAP_AND_TERRAIN.md#2-elevation--cover--bricks-are-higher-than-bricks).
-- **Melee (Contact Range):** when bases touch, the fight becomes simultaneous: attacker rolls AD, defender rolls DD at its *melee* save. Both sides add +1 AD for every model still standing in a squad of 4+ ("weight of numbers"). Melee is where broken squads go to die — or shine.
+- **Melee (Contact Range):** when bases touch, the fight becomes simultaneous: attacker rolls AD, defender rolls DD at its *melee* save. Both sides add a flat **+1 AD while 4+ models remain standing** ("weight of numbers") — one bonus per unit, not one per model; read it that way and big squads stay powerful without becoming mathematically absurd.
+- **Boarding vehicles & Brickmechs:** machines never fight squads hull-to-hull. When a squad ends its activation in Contact Range with an enemy vehicle or mech, it attacks the *crew inside*: resolve as a Clash against Structure using the defender's DEFENSE POOL rolled at **5+** (unarmored). This is your anti-armor tool — and why armor lists must keep moving.
 - **Overwatch-style reaction (optional):** spend 1 Momentum *before* your opponent's activation to let one unit shoot at half AD against a moving target. Great rule for teaching new players that defense isn't passive.
 
 ---
@@ -125,6 +133,35 @@ This mode is the fastest path to a great first game and the best place to test h
 
 ---
 
-## 8. Teaching WARBRICK to a friend (60-second pitch)
+## 8. Playtest Report (automated simulation) 🧪
+
+*Balance claims in this doc were stress-tested with a rules-faithful Python simulator (`tools/playtest_sim.py`, included in the repo). Method: Monte-Carlo games on a 30×18-stud board with static forest cover zones, alternating activations, abstracted LOS, and simple spend policies (attacker rerolls blank attacks; defender emergency-rerolls against lethal threats). N=300–400 games per matchup.*
+
+### Results (grid sim, annihilation win condition)
+| Matchup | A win% | B win% | Avg turns |
+|---|---|---|---|
+| Line vs Line mirror | 53.3 | 46.7 | 5.2 |
+| Assault Troops vs Elite Guard | 31.0 | 69.0 | 4.8 |
+| Skirmishers vs Skirmishers | 48.7 | 51.0 | 7.1 |
+| Tank + 2 squads + Operative vs 2 squads | 100.0 | 0.0 | 4.5 |
+| Brickmech + 2 squads + Operative vs 2 squads | 100.0 | 0.0 | 4.4 |
+| Swarm (3 skirmisher squads) vs tank + elite | 7.0 | 93.0 | 6.6 |
+
+### What the data told us, and what we changed
+1. **Annihilation favors armor almost absolutely.** High Defense Pools cancel small-AD attacks to near-zero net damage, and nothing forces tanks/mechs into contact range. → Fixed by making **objective scoring the default victory condition** (§5) so heavy units must cross open ground; annihilation demoted to quick mode with this exact caveat printed above.
+2. **Boarding is the only reliable anti-armor tool in an open field.** Squads that reach Contact Range hurt machines even when every shot bounces off armor. → Formalized as a rule (§6 Boarding) so players know it exists and aim for it.
+3. **Weight-of-numbers needed a reading.** "+1 AD per model standing in a squad of 4+" reads like exponential scaling; the sim confirms flat +1 at threshold keeps big squads strong without exploding melee math. → Clarified in §6.
+4. **Momentum economy is healthy but pool-limited.** Earned ~2.5–4.4 Momentum per game against a cap of 3 with conservative spend policies — pools saturate in swarm games, meaning *spending* decisions (not earning) are the real lever. No rule change; table-side reminder: don't hoard past turn 8.
+5. **Elite Guard dominance is by design and only appears without objectives.** Save 2+ squads win attrition but cannot hold ground they never contest — exactly the counterplay this doc claims ("elite guards lose to massed fire and objectives they can't hold"). Objectives fix it; no stat change needed.
+6. **Skirmish mirrors stay ~50/50 with the longest games** — harassment archetypes behave as intended: they stall fights rather than win them outright.
+
+### Open questions for future playtests
+- Objective-scoring games (the real default) have not been simulated yet — expect heavy lists to drop several percentage points once holding ground matters more than killing.
+- Peek Rule and terrain-blocking LOS are untested at scale; the sim used static cover bonuses only.
+- Quirk Dice (§7 of Lore) add variance that a pure-stat sim can't capture — test them in live play first.
+
+---
+
+## 9. Teaching WARBRICK to a friend (60-second pitch)
 
 > "Roll dice until the enemy is smaller than you. Higher terrain gives better saves. A natural six means something dramatic happens and everyone gets to gloat for one second. Momentum lets your whole army cheat physics once per turn, but only three times at most. That's it — now pick a side."

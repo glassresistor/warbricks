@@ -71,6 +71,7 @@ Max pool: **3**. Max spend per unit per turn: **2**.
 1. **Command Phase** — both sides play a Command Card face-down; higher card activates first. Ties = defender wins.
 2. **Activation Phase** — activate one squad at a time. A squad may Move, then Shoot or Fight (not both), then use any special rules.
 3. **End Phase** — collect Momentum for objectives held and enemies destroyed this turn.
+4. **Victory** — standard play: one Victory Stud per objective held at end of turn, first army to 5 wins (Core Rules §5). Annihilation quick mode exists but favors armor lists; use it as a training ground.
 
 ---
 

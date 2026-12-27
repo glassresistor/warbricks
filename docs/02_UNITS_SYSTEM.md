@@ -77,6 +77,8 @@ This is where WARBRICK gets silly in the best way: **you build the machines out 
 | **Armor Save** | The machine's save (usually better than infantry: 2+–3+). |
 | **Keywords** | `Hull-Sealed` (crosses water), `Overdrive` (spend Momentum for +2 AD this turn — mechs only), `Turbo` (+4 move when it uses a Push), etc. |
 
+> 🧍‍♂️ **Boarding rule:** machines never trade hull-to-hull with infantry. When an enemy squad ends its activation in Contact Range, it attacks the *crew inside*: Clash against Structure using the defender's DEFENSE POOL rolled at **5+** (unarmored crew). Net damage removes Structure points as normal. This is the anti-armor answer printed in [Core Rules §6](03_CORE_RULES_STATS.md#6-shooting--fighting-in-practice) — and the reason armored lists must keep moving.
+
 ### 4.3 Brickmech specifics 🦾
 Brickmechs are the prestige units: large, expensive, and built to be *looked at*.
 

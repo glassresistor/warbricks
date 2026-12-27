@@ -230,6 +230,14 @@ Free-for-all scoring for three players (or two asymmetric): **Pirates vs Marines
 3. Pick one Quirk per crew and declare Marine presence at army drafting — the table decides whether they're allies, enemies, or both.
 4. Play the dreams: Crew Spirit, Last Freedom Stand, and memorial rerolls are your dramatic climax buttons. Press them when it matters.
 
+### 7.6 Sample Mission — Three Flags on the Island Chain 🏴‍☠️⚓
+*The stress-test scenario for the whole layer: pirates, Marines and Free Captains fighting over one island chain.*
+- **Table:** three Sector Plates in a row (the chain), joined by rumor lines; roll Boon & Rumor per plate (§7.1). Middle plate holds the Lost Chest diorama as the double-value objective.
+- **Armies:** Player A fields a pirate crew (Operative captain + assault squad + skirmishers, one Quirk Dice pick). Player B fields the Marines — Tidemarshal's Compact or Harbor Marines per world (§7.3) with Formation Save active while holding objectives. Player C (or an NPC side controlled by whoever loses the previous battle) fields Free Captains: two cheap squads and a letter-of-marque vehicle.
+- **Scoring:** bounty tokens only — one gold brick per held objective at end of turn, plus one token transferred instantly for killing any named Operative (§7.4). First to 6 bounty studs wins; annihilation is never required.
+- **Why it works:** three flags mean nobody can grind safely in the open (objectives force movement), Marines must hold ground to earn Formation Save while pirates must close distance to board, and Free Captains win by stealing tokens rather than winning fights. Every mechanic from §7 gets exercised in one night — including Last Freedom Stand, because someone will be at half strength holding the middle plate.
+- **After-action ritual:** winners write the campaign's next villain into the Ship Logs book; losers get to name the island they lost it on.
+
 ---
 
 ## 8. LEGO Tie-Ins — The Box You Already Own 🧱
