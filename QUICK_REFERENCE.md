@@ -74,6 +74,21 @@ Max pool: **3**. Max spend per unit per turn: **2**.
 
 ---
 
+## 🧱 TOKEN LEGEND (built pieces)
+
+| Token | What it is | Use |
+|---|---|---|
+| ⚪🟡 Amber round stud | **Momentum Stud** | Pool tray: fill = earned, remove = spent (max 3) |
+| 🔴 Red plate row / clip strip | **Structure tracker** | One per Structure point; remove on damage |
+| 🚩 Flag element | **Status flag** | White = last stand · Black = wreck/out of action |
+| 🟡 Gold brick/tile | **Objective or loot marker** | Hold at end of turn = +1 Momentum |
+| 🔮 Purple die, kept aside | **Glitch Die** | Neon Concord misfire/chaos rolls only |
+| 🎖️ Numbered tile under a cup | **Command Cap** | Secret initiative pick; lift to reveal |
+
+Full builds in `docs/05_COMPONENTS_DICE_TOKENS.md`.
+
+---
+
 ## 🌍 PICK YOUR WORLD TONIGHT
 
 | Setting | Vibe | Best play style |

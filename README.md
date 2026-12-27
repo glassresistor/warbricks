@@ -35,6 +35,7 @@
 | [⚔️ Units: Characters, Vehicles & Brickmechs](docs/02_UNITS_SYSTEM.md) | Every unit type on the table — from a lone Operative to a 60-brick Kaiju Mech |
 | [🎯 Core Stats System: The Clash](docs/03_CORE_RULES_STATS.md) | Movement, saves, attack dice, Momentum, and the balance math for home play |
 | [🌍 Lore & Settings](docs/04_LORE_AND_SETTINGS.md) | Four worlds to fight in — each tuned to a different style of play and storytelling |
+| [🧱 Components: Dice, Counters & Tokens](docs/05_COMPONENTS_DICE_TOKENS.md) | Brick-built dice housings, Momentum pool trays, Command Caps, counters, and character customization examples |
 | [⚡ Quick Reference Card](QUICK_REFERENCE.md) | Everything you need at the table, one page |
 
 ---
