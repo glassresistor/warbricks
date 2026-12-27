@@ -3,6 +3,8 @@
 
 *Settings in WARBRICK aren't just backstory — each one is tuned to a different way of playing and telling stories. Pick the world that matches the night you want: epic campaigns, desperate asymmetry, fast heists, or swashbuckling naval chaos.*
 
+> 🏴‍☠️ **Every world carries the same extra layer:** pirate-and-island flavor with an anime freedom heart — island chains as campaign maps, crew bonds that refuse to lose, and **Marines** available as an optional law-enforcement faction in any army (or as a third side). The shared rules live in [§7](#7-the-pirate--island-layer--anime-freedom-flavor-everywhere); each setting below lists its own hooks.
+
 ---
 
 ## 1. The Stud Realms ⚔️
@@ -23,6 +25,12 @@
 3. **Mission 3 – The Melting:** boss mission — the Hollow Choir brings out *The Melt*, a Big Brick siege-golem. Victory condition: not killing it, but collapsing its reactor tower (a fragile scenery piece) before turn 5.
 
 **Storytelling tools:** "Tableaus of the Fallen" — when an Operative dies, its player narrates one sentence of last words; the GM writes them on a memorial plate and reads them aloud whenever that hero's squad fights again. By mission 6, your table has folklore nobody designed in advance.
+
+### 🏴‍☠️ Pirate & Island Layer — The Free Ports of the Shattered Sea
+Coastal duchies ring every continent-shard: harbor dioramas built on single Sector Plates with dock cranes (Technic beams), lighthouse towers, and palm-canopy forests. Run campaigns as an **island chain** (§7): each island is one plate, rolled for Boon & Rumor before deployment. The anime heart here is the **oath-as-dream**: knightly vows are literal dreams your crew refuses to outgrow — invoke Crew Spirit when a banner squad would break.
+
+### ⚓ Marine Option Here — The Tidemarshal's Compact
+Stud-law incarnate: white-caped line infantry in Save 3+ plate who hold objectives and enforce the peace between squabbling shard-kingdoms. Field them as a Marine Detachment slot in any army, or let them be the third flag in a Three-Flag Brawl against both pirate leagues.
 
 ---
 
@@ -47,6 +55,12 @@
 
 **Storytelling tools:** "The Machine Speaks" — whenever a Brickmech scores a Critical Snap or overheats, its player improvises one mechanical sound or radio phrase for it ("Krrrk-KLANG… *we are not dying today*"). Tables fall in love with these machines instantly.
 
+### 🏴‍☠️ Pirate & Island Layer — Raider Atolls of the Salt Sea
+The melted world left a brackish inland sea: junk-atoll islands where raider convoys fight over filter-reefs. Islands here are **wreck dioramas** — hull ribs as terrain walls, funnel masts as watchtowers. Rumors point to sunken convoy gold; Boons include *Reef Maze* (vehicles move at half speed) and *Kelp Shallows* (free cover everywhere). Freedom flavor: every Rustfall crew is chasing the same dream — one last run that buys everyone else a home.
+
+### ⚓ Marine Option Here — The Scrapfleet Marshals
+Welded-plate lawmen in salvaged hull armor, Save 3+ with Formation Save. They patrol the atolls taxing salvage and escorting convoys — which makes them natural enemies of every Junk Titans crew *and* natural allies against worse things.
+
 ---
 
 ## 3. Neon Concord 🌆
@@ -68,6 +82,12 @@
 - **Holdout:** place all tall terrain in a 4-stud radius; defenders survive 5 turns with at least half their squad standing. Attackers win by turn 6 or total wipe.
 
 **Storytelling tools:** "Street Legend" — each gang has one named street legend minifig (a fixer, a courier, a ghost-runner). When the legend dies, the *next* player to use that model's name in any future battle inherits the title and its +1 Talent Die forever. Legends become table mythology fast.
+
+### 🏴‍☠️ Pirate & Island Layer — The Offshore Rig Archipelago
+Beyond Neon City's glow lie decommissioned rigs turned into freeport islands: dockside gang crews (the city's pirates), smuggling lanes, and rig-cities that declare for nobody. Missions here are **heists with a harbor twist** — steal the data-brick *and* escape by boat before the tide turner fires. Anime flavor at maximum volume: found-family gangs who'd burn the arcology for each other.
+
+### ⚓ Marine Option Here — Harbor Marines, Concord 7th Fleet
+Corporate blue-armor with a badge they actually believe in. Save 3+, Formation Save while holding objectives, and one Warrant barrage per battle. They're the law *and* the corps' muscle — perfect as an optional detachment for gang armies who want legitimacy, or as the clean side in a three-way harbor brawl.
 
 ---
 
@@ -92,6 +112,12 @@
 
 **Storytelling tools:** "Ship Logs" — each crew keeps a one-line log entry per battle ("Day 12: we sank the Gilded Serpent and took her flag. It's hanging in the galley. It looks terrible."). Campaign winners compile all logs into a printed book of their fleet's history. This is the setting where players *want* to keep records — lean into it.
 
+### 🏴‍☠️ Pirate & Island Layer — The Whole World Is Now An Archipelago
+Brick Ocean already lives here: make the **island chain the campaign map itself**, one diorama plate per island, connected by rumor lines (dotted routes on your table). Bounty tokens replace generic loot markers for piracy missions; every wanted crew gets a Wanted Poster card pinned to their island diorama with their crimes written in the players' own words. The anime freedom heart is native here: crews are found families chasing impossible dreams across the horizon.
+
+### ⚓ Marine Option Here — His Majesty's Marines (or Their Opposite)
+Pick your side of the law: royal Marines hunting the Free Ports League, *or* a reformed pirate crew granted a letter of marque and turned into the crown's own Marines. Same rules either way (§7) — the flavor difference is who writes the posters.
+
 ---
 
 ## 5. Mixing & Matching Worlds 🎨
@@ -109,4 +135,55 @@ The settings are modular like everything else:
 | Fast, punchy missions under an hour | **Neon Concord** |
 | Chaos, pirates and boarding parties | **The Brick Ocean** |
 
-Whichever world you choose: build the terrain first, name your Operatives before you play them, and remember — **in WARBRICK, a natural six means something worth remembering.** 🧱🔥
+Whichever world you choose: build the terrain first, name your Operatives before you play them, and remember — **in WARBRICK, a natural six means something worth remembering.** 🧱
+
+---
+
+## 7. The Pirate & Island Layer — Anime Freedom Flavor (Everywhere) 🔥🏴‍☠️⚓
+
+*One shared toolkit that rides on top of any setting. These rules add drama, not power: they make crews feel like anime found-family bands and make Marines feel like a real third option at the table.*
+
+### 7.1 Island Chains as Campaign Maps 🗺️
+Build one island per Sector Plate (a harbor diorama, reef, rig-atoll or junk-reef). Before deploying on any island plate, roll **d6 for Boon** and **d6 for Rumor**:
+
+| d6 | Island Boon | Effect |
+|---|---|---|
+| 1–2 | Palm Canopy | Forest cover available everywhere on the plate |
+| 3–4 | Shallow Reef | Vehicles move at half speed; foot troops ignore water rules here |
+| 5 | Lighthouse Tower | High ground (6+ bricks) with a flagpole — Peek Rule heaven |
+| 6 | Smuggler's Cave | One hidden Loot marker placed face-down under terrain |
+
+| d6 | Island Rumor | What it points to |
+|---|---|---|
+| 1–2 | Treasure chest sighting | Place a gold-brick loot marker on the island |
+| 3–4 | Marine garrison incoming | Opposing side may field one extra Marine squad this battle |
+| 5 | Wanted poster nailed to the dock | Name an enemy Operative; killing them pays +1 Momentum immediately |
+| 6 | A dream worth dying for | The crew's flag objective token counts double this battle |
+
+### 7.2 Anime Freedom Rules Kit ✨
+- **Crew Spirit (Nakama):** once per battle, each Operative may invoke it when their squad would lose its *last* model: roll a save at the squad's normal target — on a success the squad survives at size 1 with one wound marked "unbroken" (they fight on at +1 melee AD that turn). Anime characters don't fall in chapter one.
+- **Quirk Dice:** before a campaign, each crew picks exactly **one** signature quirk from this list. One per crew keeps balance honest; counterplay is always visible:
+  | Quirk | Effect | Counter |
+  |---|---|---|
+  | Rubberbones | Ignore the first model/structure loss each turn | Massed fire beats one-at-a-time chips |
+  | Springlimbs | +1 stud melee reach; charges ignore Low Ground cover | Skirmishers keep distance and shoot |
+  | Stormvoice | Fear immunity for your whole squad | Bring your own Big Brick fear source |
+  | Ironhide | Save improved by 1 against the first attack each turn | Overwhelm with multiple activations |
+  | Gullwing | Once per battle, reposition one model up to 4 studs (a "flap") | Pin them in melee contact range |
+- **Flag of Defiance / Last Freedom Stand:** raise your faction's banner mast prop on the table. When your army holds the *last* objective and stands at half strength or fewer, for one turn all your melee attacks gain +1 AD — freedom doesn't negotiate. Once per battle, ever.
+- **Dreams Don't Die:** a fallen Operative's memorial plate grants their squad a free reroll on their first failed save in every future battle they fight together (max once per battle). Heroes live on as luck, not as units.
+
+### 7.3 The Marine Option ⚓
+Marines are **optional law** — available to any army as a slot, or as a third side:
+- **Fielding:** max one Marine squad + one Marine Operative (admiral/commodore/marshal) per army in normal play. In Three-Flag Brawl they're their own full side.
+- **Formation Save:** Marines get **+1 to their save** while within 4 studs of another Marine unit *or* while holding an objective. Order beats chaos — until it doesn't.
+- **Warrant (once per battle):** spend your entire Momentum pool for a barrage attack on one point: AD 5 @ 5+, no cover saves allowed against it. "Broadside from the horizon." The flavor changes per world; the math never does.
+
+### 7.4 Three-Flag Brawl Mode 🏴‍☠️⚓🔥
+Free-for-all scoring for three players (or two asymmetric): **Pirates vs Marines vs Free Captains** (rebels/raiders/corporate gangs — rename per world). Victory goes to whoever holds the most bounty tokens at game end, not who survives. Bounty tokens = gold bricks placed on objectives; killing a rival's named Operative transfers one token to you instantly. This is the loudest, most anime mode in WARBRICK and it balances beautifully because nobody can trust anybody.
+
+### 7.5 Adopting The Layer In Any Campaign
+1. Choose your world (§1–4) for its core mechanics and tone.
+2. Roll Boon & Rumor per island plate; place flags, posters and bounty tokens as built props (see [Components §6](05_COMPONENTS_DICE_TOKENS.md#6-big-props-over-labels)).
+3. Pick one Quirk per crew and declare Marine presence at army drafting — the table decides whether they're allies, enemies, or both.
+4. Play the dreams: Crew Spirit, Last Freedom Stand, and memorial rerolls are your dramatic climax buttons. Press them when it matters.
