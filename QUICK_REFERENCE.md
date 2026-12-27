@@ -101,3 +101,5 @@ Full builds in `docs/05_COMPONENTS_DICE_TOKENS.md`.
 Full lore in `docs/04_LORE_AND_SETTINGS.md`. Glory Gear changes looks, never stats. 🧱✨
 
 > ️ **Pirate & Island layer (all worlds):** island chains as campaign maps with Boon/Rumor rolls, Crew Spirit & Last Freedom Stand drama buttons, Quirk Dice per crew — and **Marines** fieldable by any army (Formation Save + one Warrant barrage) or as a third flag in Three-Flag Brawl. Rules: lore doc §7.
+>
+> 🎬 **Fandom Echoes & LEGO Tie-Ins:** every world has vague nameless fandom shapes (describe an Operative in one and it's canon), a signature mechanic (Oathbound Duels, Jury-Rig, Heist Clock) and real-world LEGO line hooks — Technic axles, City harbors, Bionicle crests, Ideas votes. Lore doc §7–8.

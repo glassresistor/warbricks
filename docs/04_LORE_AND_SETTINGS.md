@@ -4,6 +4,8 @@
 *Settings in WARBRICK aren't just backstory — each one is tuned to a different way of playing and telling stories. Pick the world that matches the night you want: epic campaigns, desperate asymmetry, fast heists, or swashbuckling naval chaos.*
 
 > 🏴‍☠️ **Every world carries the same extra layer:** pirate-and-island flavor with an anime freedom heart — island chains as campaign maps, crew bonds that refuse to lose, and **Marines** available as an optional law-enforcement faction in any army (or as a third side). The shared rules live in [§7](#7-the-pirate--island-layer--anime-freedom-flavor-everywhere); each setting below lists its own hooks.
+>
+> 🎬 **Every world also carries Fandom Echoes** — vague, nameless allusions to the stories your table already loves (anime, epics, heist films). Describe an Operative in one of those shapes and it's canon: write it on the card. And every world ends with a real-world **LEGO tie-in hook**, collected into [§8](#8-lego-tie-ins--the-box-you-already-own).
 
 ---
 
@@ -31,6 +33,19 @@ Coastal duchies ring every continent-shard: harbor dioramas built on single Sect
 
 ### ⚓ Marine Option Here — The Tidemarshal's Compact
 Stud-law incarnate: white-caped line infantry in Save 3+ plate who hold objectives and enforce the peace between squabbling shard-kingdoms. Field them as a Marine Detachment slot in any army, or let them be the third flag in a Three-Flag Brawl against both pirate leagues.
+
+### 🎬 Fandom Echoes — shapes, never names
+- An immortal elf who collects memories instead of gold and walks half a step behind every party she outlives.
+- A monkey king whose staff shrinks to fit in his pocket and grows to block the sky.
+- A guild where every member is certain they're the chosen one — and none of them are wrong, which is the problem.
+
+### ⚔️ Signature Mechanic — Oathbound Duels
+Once per battle either side may challenge an enemy Operative (within 4 studs, both agree):
+1. One-on-one Clash using only the challenger's weapon profile vs the defender's save — single models, no squads.
+2. Winner: their squad gains +1 AD next turn; loser's player writes how the oath was kept or broken on a card that stays visible until someone dies.
+3. Duels ignore Momentum, cover and bystanders. Honor is its own balance knob.
+
+🧱 **LEGO Tie-In Hook:** Bionicle-style tribal identity — each faction wears an element crest pin (a colored 1x1 round plate) that decides which Quirk Dice (§7.2) their crew may pick. Fan armies get the Ideas treatment: at campaign start players submit one list to a table vote; the winner becomes canon for everyone's next game.
 
 ---
 
@@ -61,6 +76,16 @@ The melted world left a brackish inland sea: junk-atoll islands where raider con
 ### ⚓ Marine Option Here — The Scrapfleet Marshals
 Welded-plate lawmen in salvaged hull armor, Save 3+ with Formation Save. They patrol the atolls taxing salvage and escorting convoys — which makes them natural enemies of every Junk Titans crew *and* natural allies against worse things.
 
+### 🎬 Fandom Echoes
+- A war rig chasing rain across a salt desert, burning less than it drinks.
+- A girl who breathes the spores and still smiles at the horizon.
+- Spirits live in the moss on the Technic pipes; feed them scrap or they eat your convoy's wiring.
+
+### 🛠️ Signature Mechanic — Jury-Rig (once per battle, per vehicle)
+Spend 1 Momentum **and retire one Glory Gear prop** from that machine (banner mast, antenna, painted plate): repair 1 Structure and gain +1 AD until next turn. The cosmetic loss is real at the table — your pride hurts where it counts. No stat line was broken; a trophy was sacrificed.
+
+🧱 **LEGO Tie-In Hook:** Technic / Expert-Builder MOC culture — *if it turns on axles, it's a tank.* Junkbox builds are legal chassis, and at campaign end armies are judged by their battle photos: one picture of your machine mid-clash earns +1 table-presence vote.
+
 ---
 
 ## 3. Neon Concord 🌆
@@ -88,6 +113,16 @@ Beyond Neon City's glow lie decommissioned rigs turned into freeport islands: do
 
 ### ⚓ Marine Option Here — Harbor Marines, Concord 7th Fleet
 Corporate blue-armor with a badge they actually believe in. Save 3+, Formation Save while holding objectives, and one Warrant barrage per battle. They're the law *and* the corps' muscle — perfect as an optional detachment for gang armies who want legitimacy, or as the clean side in a three-way harbor brawl.
+
+### 🎬 Fandom Echoes
+- A courier with chrome arms and a debt that outruns light.
+- The city dreams in neon and forgets its people's names; someone remembers anyway.
+- A ghost hacker who wears the network like a second skin and pays rent in secrets.
+
+### ⏱️ Signature Mechanic — Heist Clock
+Heist and holdout missions run on a visible clock token (a red 1x1 plate flipped each turn). At **0**, alarms fire: defenders gain Harbor Marine reinforcements (§7.3) next activation, and the clock resets to half its value once only. Runners must choose: finish the job or survive the sirens.
+
+🧱 **LEGO Tie-In Hook:** LEGO City lineage — harbor districts, cargo cranes and police piers are literal City-set DNA; build them from any City-era bin. DREAMZzz-style dream-heist energy: once per campaign runs *the heist that isn't real* — all terrain placed by the loser of the previous game.
 
 ---
 
@@ -117,6 +152,13 @@ Brick Ocean already lives here: make the **island chain the campaign map itself*
 
 ### ⚓ Marine Option Here — His Majesty's Marines (or Their Opposite)
 Pick your side of the law: royal Marines hunting the Free Ports League, *or* a reformed pirate crew granted a letter of marque and turned into the crown's own Marines. Same rules either way (§7) — the flavor difference is who writes the posters.
+
+### 🎬 Fandom Echoes — the layer's native home
+- A rubber-bodied captain who laughs at consequences and owes everyone lunch.
+- A swordsman with three blades, one dream, and a crew that would burn the world for him.
+- A boy in a straw hat waiting for his ship to arrive; every port on this map is looking too.
+
+🧱 **LEGO Tie-In Hook:** the real pirate lineage — 1980s red-and-black minifig buccaneers, collector island dioramas of today, and Ideas-table submissions of fan-designed ships. Campaigns end with a **fleet photo**: every surviving ship photographed on its island plate for the Ship Logs book (§4).
 
 ---
 
@@ -187,3 +229,23 @@ Free-for-all scoring for three players (or two asymmetric): **Pirates vs Marines
 2. Roll Boon & Rumor per island plate; place flags, posters and bounty tokens as built props (see [Components §6](05_COMPONENTS_DICE_TOKENS.md#6-big-props-over-labels)).
 3. Pick one Quirk per crew and declare Marine presence at army drafting — the table decides whether they're allies, enemies, or both.
 4. Play the dreams: Crew Spirit, Last Freedom Stand, and memorial rerolls are your dramatic climax buttons. Press them when it matters.
+
+---
+
+## 8. LEGO Tie-Ins — The Box You Already Own 🧱
+
+*Tie-ins are seasoning, not sauce: none of these lines changes a stat. They change how the table looks back at you.*
+
+| Line / idea | Plugs into WARBRICK as… |
+|---|---|
+| **Technic** | Chassis & mech rule-of-thumb: *axles = mobility, beams = structure*. If it turns on an axle, it's a tank. |
+| **Creator / Expert Builders / MOC culture** | Glory Gear sculpting and build-video presence votes at campaign end (Components §4) |
+| **Ideas (fan-designed sets)** | Army submission & table vote at campaign start — canon by player election (§7.5 step 3) |
+| **Bionicle** | Element crest pins deciding Quirk picks; tribal faction identity as Operative talent flavor |
+| **City** | Harbor dioramas, cargo cranes, police piers — the literal DNA of Marine and freeport terrain |
+| **Pirates theme lineage (1980s → collector islands)** | Brick Ocean ship builds, Wanted Posters, and end-of-campaign fleet photos |
+| **Movie/meta humor** (*the yellow-headed hero who fixes everything with one brick*) | Critical Snap taunts and Table Presence jokes; a single 1x1 brick saving the day is always legal drama |
+| **Duplo / oversized bricks** | Big Brick kaiju scale, played straight: if it's bigger than your minifig, it's a boss fight |
+| **Architecture-style display bases** | Island diorama plates that double as objective terrain — beauty with mechanical teeth |
+
+**The one rule of tie-ins:** flavor is free, stats are not. A Bionicle crest decides which Quirk you *may* roll; it never adds a die to the pool. That's what keeps home play honest while your table looks like a licensed theme park.
