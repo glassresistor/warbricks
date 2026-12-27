@@ -85,6 +85,7 @@ Max pool: **3**. Max spend per unit per turn: **2**.
 | 🟡 Gold brick/tile | **Objective or loot marker** | Hold at end of turn = +1 Momentum |
 | 🔮 Purple die, kept aside | **Glitch Die** | Neon Concord misfire/chaos rolls only |
 | 🎖️ Numbered tile under a cup | **Command Cap** | Secret initiative pick; lift to reveal |
+| 🟡 Gold stud in slot 1–5 | **Victory Stud** | One per objective held at end of turn; first to five wins (tracker trays, Components §6) |
 
 Full builds in `docs/05_COMPONENTS_DICE_TOKENS.md`; model manuals (galleon / flagship / mech) in `docs/06_BUILD_EXAMPLES.md`.
 

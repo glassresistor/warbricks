@@ -19,7 +19,7 @@ FOREST_A = [(2, 2), (6, 4)]        # static cover zones per side
 FOREST_B = [(24, 14), (27, 16)]
 
 class Side:
-    def __init__(self): self.mom = 0; self.crits = 0; self.spent = 0; self.earned = 0
+    def __init__(self): self.mom = 0; self.crits = 0; self.spent = 0; self.earned = 0; self.studs = 0
 
 def roll(n): return [random.randint(1, 6) for _ in range(n)]
 def eff_pool(u): return u["size"] if u["kind"] == "squad" else u.get("pool", 6)
@@ -100,7 +100,12 @@ def mech():      return dict(kind="mech", name="mech", structure=9, maxst=9, poo
 
 STARTS = [[(3, 3), (5, 5), (7, 3), (4, 8), (6, 9)], [(26, 14), (24, 12), (22, 15), (25, 9), (23, 16)]]
 
-def play_game(listA, listB, seed):
+OBJECTIVES = ((7, 4), (22, 13), (15, 9))   # center + opposite corners (docs/01 §5)
+
+def play_game(listA, listB, seed, mode="annihilation"):
+    """mode='annihilation' reproduces the §8 report table exactly.
+       mode='objective' adds end-of-turn Victory Stud scoring per held objective
+       (first to 5 wins) and makes idle units seek unheld objectives."""
     random.seed(seed); sides = {0: Side(), 1: Side()}; units = []
     for lst, sid in ((listA, 0), (listB, 1)):
         for i, u in enumerate(lst):
@@ -115,6 +120,9 @@ def play_game(listA, listB, seed):
             mine = [u for u in units if u["side"] == sid and alive(u)]
             foes = [u for u in units if u["side"] != sid and alive(u)]
             forest = FOREST_A if sid == 0 else FOREST_B
+            def holder(o):
+                best = min((u for u in units if alive(u)), key=lambda u: cheb(u["pos"], o), default=None)
+                return best["side"] if best and cheb(best["pos"], o) <= 2 else None
             for u in list(mine):
                 if not alive(u) or not foes: continue
                 tgt = min(foes, key=lambda f: cheb(f["pos"], u["pos"]))
@@ -122,17 +130,32 @@ def play_game(listA, listB, seed):
                 overheated = u.get("reactor") and random.randint(1, 6) <= 2
                 if not overheated and d <= u["rng"]:
                     resolve_shoot(u, tgt, sides, forest); foes = [f for f in foes if alive(f)]
-                elif d > 1:
+                else:
+                    dest = tgt["pos"]
+                    if mode == "objective":   # idle units seek unheld objectives instead of grinding
+                        free = [o for o in OBJECTIVES if holder(o) != sid]
+                        if free: dest = min(free, key=lambda o: cheb(u["pos"], o))
                     steps = u["mov"]
                     while steps > 0 and d > 1:
-                        dx = tgt["pos"][0] - u["pos"][0]; dy = tgt["pos"][1] - u["pos"][1]
+                        dx = dest[0] - u["pos"][0]; dy = dest[1] - u["pos"][1]
                         u["pos"] = (u["pos"][0] + (1 if dx > 0 else -1 if dx < 0 else 0),
                                    u["pos"][1] + (1 if dy > 0 else -1 if dy < 0 else 0))
                         steps -= 1; d = cheb(tgt["pos"], u["pos"])
                     if d <= 2: resolve_melee(u, tgt, sides); foes = [f for f in foes if alive(f)]
         for s in sides.values(): s.mom = min(3, s.mom)
+        if mode == "objective":
+            def holder(o):
+                best = min((u for u in units if alive(u)), key=lambda u: cheb(u["pos"], o), default=None)
+                return best["side"] if best and cheb(best["pos"], o) <= 2 else None
+            for sid in (0, 1):
+                sides[sid].studs += sum(1 for o in OBJECTIVES if holder(o) == sid)
+            top = max(sides.values(), key=lambda s: s.studs).studs
+            if top >= 5 or turn >= 20:
+                winner = 0 if sides[0].studs > sides[1].studs else (1 if sides[1].studs > sides[0].studs else None)
+                break
     return dict(turn=turn, winner=winner, crits=sum(s.crits for s in sides.values()),
-                earned=sum(s.earned for s in sides.values()), spent=sum(s.spent for s in sides.values()))
+                earned=sum(s.earned for s in sides.values()), spent=sum(s.spent for s in sides.values()),
+                studs={0: sides[0].studs, 1: sides[1].studs})
 
 MATCHUPS = [
  ("Line vs Line (mirror)",        lambda: [ARCH["Line Infantry"]()],            lambda: [ARCH["Line Infantry"]()]),

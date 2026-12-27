@@ -175,6 +175,9 @@ A tall stack (6+ bricks) with a flagpole on top. Place one per battlefield flank
 ### The Treasure Chest 🟡🔵
 (From [Lore §4](04_LORE_AND_SETTINGS.md#4-the-brick-ocean-)) A hinged-lid build holding the Lost Chest campaign prize — open it only on the final mission, and let whoever opens it narrate the epilogue.
 
+### The Victory Stud Tracker 🏆
+Two shallow trays (Technic walls + one plate base each) with **five slots per side**, marked 1–5. Every objective held at end of turn moves one amber/gold stud from your pool tray into the next empty slot — visible, shared truth, zero bookkeeping disputes. At five studs in a row you announce it by flipping a black tile over the tracker's center: **victory**. The trackers double as spare-stud storage between campaigns, and because the slots fill left-to-right like the Momentum pool, players can read the race at a glance without asking anyone anything.
+
 **Why this beats stickers:** every prop above is terrain *and* a game-state marker at once. The table gets more interesting, the components get tougher, and nobody has to read tiny print mid-turn because "the gold brick on the tall stack" says everything you need to know.
 
 ---

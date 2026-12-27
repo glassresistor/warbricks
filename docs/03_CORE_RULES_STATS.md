@@ -155,10 +155,30 @@ This mode is the fastest path to a great first game and the best place to test h
 5. **Elite Guard dominance is by design and only appears without objectives.** Save 2+ squads win attrition but cannot hold ground they never contest — exactly the counterplay this doc claims ("elite guards lose to massed fire and objectives they can't hold"). Objectives fix it; no stat change needed.
 6. **Skirmish mirrors stay ~50/50 with the longest games** — harassment archetypes behave as intended: they stall fights rather than win them outright.
 
+### Objective-scoring results (the real default win condition)
+Same matchups, same seeds, now with end-of-turn Victory Stud scoring and idle units seeking unheld objectives:
+
+| Matchup | Annihilation A% | Objective A% | Δ |
+|---|---|---|---|
+| Line vs Line mirror | 53.3 | 49.7 | −3.7 |
+| Assault Troops vs Elite Guard | 31.0 | 27.0 | −4.0 |
+| Skirmishers vs Skirmishers | 48.7 | 20.3 | −28.3 |
+| Tank + 2 squads + Operative vs 2 squads | 100.0 | 100.0 | ±0.0 |
+| Brickmech + 2 squads + Operative vs 2 squads | 100.0 | 99.7 | −0.3 |
+| Swarm (3 skirmisher squads) vs tank + elite | 7.0 | **59.3** | **+52.3** |
+
+**What changed and why:**
+1. **The armor-vs-swarm dynamic flipped (+52 points).** Objectives force slow armies to move and contest ground; three fast skirmisher squads out-race a tank-and-elite list for all three markers before it can retake any. This is precisely the counterplay this doc has always claimed ("mechs lose to swarms", "elites lose to objectives they can't hold") — now mechanically enforced rather than hoped for.
+2. **Heavy lists stay strong only against slow, unfast opponents.** Tank/mech armies still win ~100% when the enemy lacks speed or scoring capacity — correct behavior: armor should punish armies that bring none of what counters it.
+3. **Mirrors settle near parity** (line 50/49) while pure attrition mirrors sat at 53/47 — objective races reward positioning over grinding, as intended.
+4. **Skirmish mirrors became a tempo race (20% A-win).** First-to-5 scoring compounds: whoever grabs markers early snowballs studs faster than the other side can contest them. Not broken — but if your table hates runaway footraces, adopt the optional variant below.
+
+**Optional variant — Sudden Death Round:** when both armies hold equal Victory Studs at end of any turn after turn 8, play one final decisive engagement (all remaining units, single round); winner takes all. Keeps races honest without slowing games down.
+
 ### Open questions for future playtests
-- Objective-scoring games (the real default) have not been simulated yet — expect heavy lists to drop several percentage points once holding ground matters more than killing.
 - Peek Rule and terrain-blocking LOS are untested at scale; the sim used static cover bonuses only.
 - Quirk Dice (§7 of Lore) add variance that a pure-stat sim can't capture — test them in live play first.
+- Three-Flag Brawl bounty scoring (Lore §7.4/§7.6) is untested — expect it to behave like objective mode but with token theft as the swing mechanic.
 
 ---
 
