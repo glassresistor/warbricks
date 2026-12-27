@@ -1,0 +1,86 @@
+
+# ⚡ WARBRICK — Quick Reference Card
+
+*Print this page. Fold it in half. Keep dice on top.*
+
+---
+
+## 🎲 THE CLASH (core resolution)
+
+Every attack works the same way, no matter what's shooting:
+
+```
+ATTACKER                          DEFENDER
+Roll Attack Dice (AD)             Roll Defense Dice (DD)
+Each die that hits its            Each die that saves cancels
+Target Number = HIT               1 hit. Lower is better on save.
+
+Net damage = Hits − Saves (min 0) → remove models / deal wounds
+```
+
+- **Hit Target:** usually **4+** (weapons may say otherwise).
+- **Save roll target number** printed on the unit card — e.g. `3+` means a 3, 4, 5 or 6 saves.
+- **Natural 6 on any attack die = CRITICAL SNAP!** +1 damage and a free taunt line at your opponent.
+
+---
+
+## 🧱 TERRAIN IN ONE BREATH
+
+| Terrain height | Cover effect | Line of sight |
+|---|---|---|
+| Low (≤2 bricks) | **+1 save** while behind it | Always visible |
+| Medium (3–5 bricks) | **Blocks LOS**, +1 save if you can't be seen properly* | Blocked unless peering over |
+| Tall (6+ bricks) | Blocks everything | Fully blocked; must climb or go around |
+
+\* *Peek rule: lean a minifig against the edge — visible = no cover.*
+
+- **Movement:** measured in studs. Climbing costs 1 extra stud per level climbed.
+- **Blue plates** are water: foot units can't cross without a boat; vehicles need hulls that float (yes, really).
+
+---
+
+## 🎖️ UNIT CARD ANATOMY
+
+```
+┌─────────────────────────────┐
+│ NAME & FACTION              │
+│ TYPE / SIZE                 │  ← Squad of N minifigs, Vehicle, Brickmech…
+│ MOV: X studs                │
+│ SAVE: Y+                    │
+│ WEAPONS (AD @ target)       │  ← Attack Dice and hit number
+│ DEFENSE POOL (DD)           │  ← dice rolled when defending
+│ SPECIAL RULES               │
+└─────────────────────────────┘
+```
+
+- **Characters** attach to a squad → the squad uses the character's card.
+- **Vehicles/Brickmechs** have Structure instead of model count; crew minifigs ride inside (rules in full doc).
+
+---
+
+## 🔥 MOMENTUM (your army-wide fuel)
+
+Earn 1 Momentum when: you score a Critical Snap, destroy an enemy unit, or hold an objective.
+Spend 1 to: **reroll** any dice pool · **push** a unit +2 studs · **overdrive** a mech's reactor (+2 AD this turn).
+Max pool: **3**. Max spend per unit per turn: **2**.
+
+---
+
+## 🏆 TURN STRUCTURE (summary)
+
+1. **Command Phase** — both sides play a Command Card face-down; higher card activates first. Ties = defender wins.
+2. **Activation Phase** — activate one squad at a time. A squad may Move, then Shoot or Fight (not both), then use any special rules.
+3. **End Phase** — collect Momentum for objectives held and enemies destroyed this turn.
+
+---
+
+## 🌍 PICK YOUR WORLD TONIGHT
+
+| Setting | Vibe | Best play style |
+|---|---|---|
+| **The Stud Realms** | High fantasy, classic warfare | Balanced points battles & long campaigns |
+| **Rustfall** | Post-apocalyptic scrap wasteland | Asymmetric: one big army vs. swarms |
+| **Neon Concord** | Cyberpunk megacity wars | Fast missions, heists, scoring decks |
+| **The Brick Ocean** | Pirates on blue plates | Naval battles that turn into boarding actions |
+
+Full lore in `docs/04_LORE_AND_SETTINGS.md`. Glory Gear changes looks, never stats. 🧱✨

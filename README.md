@@ -1,0 +1,71 @@
+
+```
+ ██╗    ██╗ █████╗ ███╗   ██╗██████╗  ██████╗ ██╗  ██╗
+ ██║    ██║██╔══██╗████╗  ██║██╔══██╗██╔═══██╗██║ ██╔╝
+ ██║ █╗ ██║███████║██╔██╗ ██║██████╔╝██║   ██║█████╔╝
+ ██║███╗██║██╔══██║██║╚██╗██║██╔═══╝ ██║   ██║██╔═██╗
+ ╚███╔███╔╝██║  ██║██║ ╚████║██║     ╚██████╔╝██║  ██╗
+  ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝      ╚═════╝ ╚═╝  ╚═╝
+
+        S N A P .   C L A S H .   C O N Q U E R .
+```
+
+# 🧱 WARBRICK — The Tabletop War You Can Build With Your Hands
+
+**WARBRICK is a spiritual successor to the great miniatures wargames**, rebuilt for a world where your army, your terrain, and your heroes are made of plastic bricks. It's 90% standard LEGO parts you probably already own, 10% decorative flair that makes your warband look *legendary* — without ever bending the rules.
+
+> A Warhammer-style epic: armies clash across modular battlefields, brickmechs stomp through ruins, and every fallen minifigure gets a story told at the table. But you can play it tonight, on a kitchen table, with what's in the bin under the bed.
+
+---
+
+## 🎲 What is WARBRICK?
+
+- **Snap-built battlefields.** The terrain *is* modular LEGO — walls that clip together, ruins you rearrange between battles, forests of foliage bricks. Rebuild the map for every mission.
+- **Squad-based armies.** Each unit card represents a squad of minifigs (or one heroic character, or one towering Brickmech). No counting 40 individual models. Fast turns, big stakes.
+- **The Clash dice system.** One simple resolution mechanic for everything: infantry firefights, mecha duels, boarding actions on the Brick Ocean. Understandable in five minutes, brutal at the table.
+- **Glory Gear, not power creep.** Capes, helmets, banners and painted armor make your warband *look* incredible. In core play they change **zero stats**. The rules stay fair; the bragging rights are forever.
+
+---
+
+## 📚 The Rulebook (start here)
+
+| Document | What's inside |
+|---|---|
+| [🗺️ Map & Terrain System](docs/01_MAP_AND_TERRAIN.md) | Sector plates, elevation, cover, line of sight, and building battlefields out of bricks |
+| [⚔️ Units: Characters, Vehicles & Brickmechs](docs/02_UNITS_SYSTEM.md) | Every unit type on the table — from a lone Operative to a 60-brick Kaiju Mech |
+| [🎯 Core Stats System: The Clash](docs/03_CORE_RULES_STATS.md) | Movement, saves, attack dice, Momentum, and the balance math for home play |
+| [🌍 Lore & Settings](docs/04_LORE_AND_SETTINGS.md) | Four worlds to fight in — each tuned to a different style of play and storytelling |
+| [⚡ Quick Reference Card](QUICK_REFERENCE.md) | Everything you need at the table, one page |
+
+---
+
+## 🧰 What do I need to play?
+
+1. **Minifigures** — any era, any theme. Heads, torsos, legs; swap them freely.
+2. **Bricks & plates** — 2x4 plates for unit bases, Technic beams and bricks for terrain walls and vehicles.
+3. **A battlefield surface** — baseplates, a large table, or even the floor with masking tape zone lines.
+4. **Dice** — six per player (or one shared pool; we're not picky).
+5. **Unit cards** — print them from the docs, or just write squad stats on index cards. Homebrew is welcome here.
+
+No minifig? Use any 1-inch-tall plastic soldier you own. No bricks? Bottle caps and cardboard work too. WARBRICK's rules are brick-agnostic; only the *soul* of it requires studs.
+
+---
+
+## 🎯 Design pillars (why this game works at home)
+
+- **Rules-light, story-heavy.** The core mechanic is one dice roll type. Everything else — lore, campaigns, salvage, glory gear — is where players shine.
+- **Modular everything.** Terrain tiles, unit cards, and settings all snap together like plates. Play the same army in four different worlds tonight.
+- **Balanced for friends, not tournaments.** A points-free "Skirmish Roster" mode means both sides pick from the *same* list. Nobody brings a superweapon; everybody brings vibes and dice.
+- **Death is drama.** When a hero falls, you narrate their last words and bolt them to a memorial plate. The army remembers. So does the game.
+
+---
+
+## 🚀 Your first battle in 10 minutes
+
+1. Lay out two Sector Plates (see [Map & Terrain](docs/01_MAP_AND_TERRAIN.md)).
+2. Pick one squad card each from the Skirmish Roster ([Core Rules](docs/03_CORE_RULES_STATS.md#-the-skirmish-roster-points-free-mode)).
+3. Roll a Command Card for initiative, deploy 12 studs apart, and **CLASH**.
+
+That's it. The rest of these docs are how you make it *yours*.
+
+**Snap into battle.** ⚔️🧱
