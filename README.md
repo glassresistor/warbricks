@@ -27,6 +27,12 @@
 
 ---
 
+## 🎮 Never run a wargame before? Start with the gamebook
+
+**[The GM's First Quest](gamebook/index.html)** lives right in this repo — an interactive, choose-your-own-adventure setup guide. Pick who is at the table (kids / family / newcomer adults) and pick your mode; it assembles a tailored checklist, opening script and troubleshooting card for your session. Works in any browser, no install needed.
+
+---
+
 ## 📚 The Rulebook (start here)
 
 | Document | What's inside |
