@@ -3,6 +3,8 @@
 
 *Print this page. Fold it in half. Keep dice on top.*
 
+> 🧒 **Never played a wargame? Playing with kids?** Use Recruit Mode instead: pre-made armies, One-Dice Duel, Valor Studs — `docs/07_RECRUIT_MODE.md`.
+
 ---
 
 ## 🎲 THE CLASH (core resolution)
