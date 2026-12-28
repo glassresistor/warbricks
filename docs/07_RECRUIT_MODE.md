@@ -92,4 +92,6 @@ When a Recruit game ends and someone asks "can we do it again with more dice?":
 2. Swap mirror armies for the **Skirmish Roster** (Core Rules §7) so they meet real counters.
 3. Reintroduce Command Caps only after both sides have won at least once without them.
 
+> 🖍️ **Pre-readers?** `printables/kids_clash_mat.pdf` teaches The Clash through pictures alone — color-coded dice frames (green = success on either side), crossed-off figures instead of casualty math, tapped studs instead of Momentum rules. Pair with `kids_icon_cards.pdf` for the armies.
+
 *Recruit Mode is not a lesser game — it's Chainmail's Fantasy Supplement logic applied to onboarding: strip the army math, promote the part everyone remembers (dice, bricks, gloating), and let the full system wait until they ask for it.*

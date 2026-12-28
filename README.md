@@ -45,6 +45,8 @@ Ready-to-print PDFs — no plastic required to start:
 - **`warbrick_battlefield_mat.pdf`** — true-scale battlefield mat (1 stud = 8 mm) with deployment bands and objective markers; baseplates sit *next to* it, never glued to it
 - **`warbrick_unit_cards.pdf`** — four blank unit cards per page, cut along the dashed line
 - **`warbrick_command_caps.pdf`** — six numbered initiative tiles for the brick-built Command Cap bluffing system
+- **`kids_clash_mat.pdf`** — picture-language teach mat: The Clash with zero rule text (green frame = success, cross a figure, tap a stud)
+- **`kids_icon_cards.pdf`** — icon-stat squad cards + Big Brick card for pre-readers (chevrons/shield/sword icons, tick tracks, Shaken demo strip)
 
 ---
 
